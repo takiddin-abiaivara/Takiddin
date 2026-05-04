@@ -1,0 +1,10 @@
+const APP_CONFIG = {
+  API_URL: "PASTE_APPS_SCRIPT_WEB_APP_URL_HERE",
+  ADMIN_PIN: "GANTI_PIN_PRIBADI_TAKIDDIN",
+  APP_NAME: "Takiddin Links",
+  DEFAULT_SLUG: "takiddin",
+  DEMO_MODE_ENABLED: true,
+  BASE_PATH: "/takiddin-links/"
+};
+
+window.APP_CONFIG = APP_CONFIG;

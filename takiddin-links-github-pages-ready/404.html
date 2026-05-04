@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Takiddin Links</title>
+  <script>
+    (function () {
+      var repoName = "takiddin-links";
+      var parts = location.pathname.split("/").filter(Boolean);
+      var repoIndex = parts.indexOf(repoName);
+      var baseParts = repoIndex >= 0 ? parts.slice(0, repoIndex + 1) : parts.slice(0, 1);
+      var slugParts = repoIndex >= 0 ? parts.slice(repoIndex + 1) : parts.slice(1);
+      var basePath = "/" + baseParts.join("/") + "/";
+      var slug = slugParts.join("/").replace(/\/+$/, "");
+      var params = new URLSearchParams(location.search);
+
+      if (slug && !params.get("page") && slug.indexOf(".") === -1) {
+        params.set("page", slug);
+      }
+
+      var query = params.toString();
+      location.replace(basePath + (query ? "?" + query : "") + location.hash);
+    })();
+  </script>
+</head>
+<body>
+  Membuka Takiddin Links...
+</body>
+</html>
